@@ -68,7 +68,7 @@ This program is distributed under three different licenses:
    (e.g. [laf](https://github.com/aseprite/laf),
    [clip](https://github.com/aseprite/clip),
    [undo](https://github.com/aseprite/undo),
-   [observable](https://github.com/aseprite/observable),
+   [observable](https://gi.com/aseprite/observable),
    [ui](src/ui), etc.).
 2. You can request a special
    [educational license](https://www.aseprite.org/faq/#is-there-an-educational-license)
